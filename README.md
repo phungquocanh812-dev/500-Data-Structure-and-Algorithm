@@ -5,3 +5,4 @@ Place for my first 500 baby coding problems
 3. PrintAllSubarraySum0
 4. SortBinary
 5. FindTheDuplicate
+6. FindTheLargestSubArr
