@@ -1,2 +1,7 @@
 # 500-Data-Structure-and-Algorithm
 Place for my first 500 baby coding problems
+1. Find a pair with the given sum in an array
+2. Check if a subarray with 0 sum
+3. PrintAllSubarraySum0
+4. SortBinary
+5. FindTheDuplicate
