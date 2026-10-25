@@ -38,6 +38,7 @@ int main() {
     if (longestSubarrayWithSum(nums, target, s, e)) {
         cout << "Subarray dai nhat: { ";
         for (int i = s; i <= e; i++) cout << nums[i] << (i < e ? ", " : " ");
+        cout << "}";
     } else {cout << "Khong tim thay subarray nao co tong = " << target << "\n";}
     return 0;
 }
