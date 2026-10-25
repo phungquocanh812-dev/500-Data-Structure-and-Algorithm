@@ -7,3 +7,6 @@ Place for my first 500 baby coding problems
 5. FindTheDuplicate
 6. FindTheLargestSubArr
 7. FindMaximumLengthSubArrWithGivenSum
+8. FindSubArrWithEqual 0 and 1
+9. Dutch National Flag Problem
+10. In-place Merge 2_Sorted_Arr
